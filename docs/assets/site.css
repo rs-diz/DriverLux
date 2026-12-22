@@ -26,7 +26,7 @@
   --gutter: clamp(20px, 5vw, 100px);
 }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--back); color: var(--white); font: 350 16px/1.45 var(--body-font); }
+body { margin: 0; background: var(--back); color: var(--white); font: 280 16px/1.45 var(--body-font); }
 a { color: inherit; text-decoration: none; }
 button, input { font: inherit; }
 a, button, summary, input { -webkit-tap-highlight-color: transparent; }

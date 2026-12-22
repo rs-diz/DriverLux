@@ -1,3 +1,4 @@
+from hashlib import sha256
 from html import escape
 from pathlib import Path
 import json
@@ -7,6 +8,7 @@ from source.graphics import icon
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
+CSS_VERSION = sha256((DOCS / "assets/site.css").read_bytes()).hexdigest()[:10]
 CARS = json.loads((ROOT / "source/cars.json").read_text(encoding="utf-8"))
 COPY = json.loads((ROOT / "source/copy.json").read_text(encoding="utf-8"))
 BY_SLUG = {car["slug"]: car for car in CARS}
@@ -261,7 +263,7 @@ def page(lang, car=None):
   <meta name="description" content="{attrs(description_meta)}">
   <link rel="canonical" href="{SITE + route(lang, slug)}">{alternates}
   <link rel="alternate" hreflang="x-default" href="{SITE + route('ru', slug)}">
-  <link rel="stylesheet" href="{prefix}assets/site.css">
+  <link rel="stylesheet" href="{prefix}assets/site.css?v={CSS_VERSION}">
   <script src="{prefix}assets/site.js" defer></script>
 </head>
 <body>
