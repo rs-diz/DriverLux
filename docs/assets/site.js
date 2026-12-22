@@ -1,5 +1,30 @@
 const disclosures = Array.from(document.querySelectorAll('.language, .mobile-nav'));
 
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+const motionVideos = document.querySelectorAll('[data-motion]');
+const motionObserver = new IntersectionObserver((entries) => {
+  for (const { target, intersectionRatio } of entries) {
+    if (intersectionRatio < 0.4 || motionPreference.matches) {
+      target.pause();
+      continue;
+    }
+    if (target.ended) target.currentTime = 0;
+    if (!target.hasAttribute('src')) target.src = target.dataset.motion;
+    target.play().catch(() => {});
+  }
+}, { threshold: 0.4 });
+
+function updateMotion() {
+  motionObserver.disconnect();
+  for (const video of motionVideos) {
+    if (motionPreference.matches) video.pause();
+    else motionObserver.observe(video);
+  }
+}
+
+motionPreference.addEventListener('change', updateMotion);
+updateMotion();
+
 document.addEventListener('click', (event) => {
   for (const disclosure of disclosures) {
     if (!disclosure.contains(event.target)) disclosure.open = false;

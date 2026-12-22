@@ -48,6 +48,14 @@ def route(lang, slug=None):
     return PATH[lang] + (f"cars/{slug}/" if slug else "") + "index.html"
 
 
+def motion(prefix, name):
+    asset = f"{prefix}assets/{name}"
+    return (
+        f'<video class="section-motion" data-motion="{asset}.mp4" poster="{asset}.webp" '
+        'width="880" height="440" muted playsinline preload="none" aria-hidden="true"></video>'
+    )
+
+
 def page(lang, car=None):
     t = COPY[lang]
     slug = car["slug"] if car else None
@@ -132,6 +140,7 @@ def page(lang, car=None):
         <a class="map-link" href="{MAP}" target="_blank" rel="noopener noreferrer">
           <img src="{prefix}assets/map.webp" alt="{block('map')}" loading="lazy"><span>{block('map')} ↗</span>
         </a>
+        {motion(prefix, 'studio-profile')}
       </div>
     </section>"""
 
@@ -211,12 +220,14 @@ def page(lang, car=None):
           </section>
           <section class="wrap about" id="about">
             <div><h2>{about[0]}</h2><p>{about[1]}</p><p>{about[2]}</p></div>
-            <div class="about-secondary"><p>{about[3]}</p><p>{about[4]}</p><p>{about[5]}</p><strong>{about[6]}</strong></div>
+            <div class="about-secondary"><p>{about[3]}</p><p>{about[4]}</p><p>{about[5]}</p><strong>{about[6]}</strong>
+              {motion(prefix, 'headlight')}</div>
           </section>
           <section class="catalog" id="catalog"><div class="wrap"><h2>{block('catalog')}</h2><div class="car-grid">{"".join(cards)}</div></div></section>
           <section class="wrap benefits" id="benefits"><h2>{block('advantages')}</h2>
             <div class="benefits-body">
               <div class="benefits-grid">{benefits}</div><div class="metrics">{stats}</div>
+              {motion(prefix, 'night-drive')}
             </div>
           </section>
           <section class="wrap reviews" id="reviews"><h2>{block('reviews')}</h2>

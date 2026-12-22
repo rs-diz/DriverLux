@@ -76,6 +76,8 @@ summary::-webkit-details-marker { display: none; }
 .about-secondary { padding-top: 9px; }
 .about-secondary strong { position: relative; z-index: 1; display: block; margin-top: 50px; font-family: var(--heading-font); font-size: clamp(26px, 3.1vw, 42px); font-weight: 400; line-height: 1.1; }
 .line-icon { display: block; width: 24px; height: 24px; flex: none; }
+.section-motion { display: block; width: 100%; height: auto; aspect-ratio: 2; object-fit: cover; background: var(--back); }
+.about-secondary > .section-motion { margin-top: 24px; }
 .catalog, .model-panel { color-scheme: light; color: var(--ink); background: var(--white); }
 .catalog { padding: clamp(45px, 4.1vw, 53px) 0 clamp(64px, 7vw, 95px); }
 .catalog h2, .model-panel h2 { color: var(--ink); }
@@ -96,6 +98,7 @@ summary::-webkit-details-marker { display: none; }
 .metrics { margin-top: clamp(54px, 7.5vw, 100px); }
 .metrics strong { font-size: clamp(24px, 4.25vw, 55px); font-weight: 500; line-height: 1.1; }
 .metrics p { margin-top: 18px; }
+.benefits-body > .section-motion { width: min(100%, 880px); margin: clamp(32px, 6vw, 78px) auto 0; }
 .reviews { padding-top: clamp(54px, 7.1vw, 95px); }
 .rating-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: end; margin: 42px 0 50px; }
 .rating-panel { background: #f9f9f9; color: var(--ink); padding: 15px; }
@@ -133,6 +136,7 @@ summary::-webkit-details-marker { display: none; }
 .map-link { position: relative; display: block; }
 .map-link img { width: 100%; object-fit: cover; aspect-ratio: 1.42; filter: grayscale(1); }
 .map-link span { position: absolute; bottom: 12px; right: 12px; padding: 8px 12px; background: var(--back); font-size: 13px; }
+.contact-visual > .section-motion { margin-top: clamp(18px, 3.5vw, 40px); }
 .booking-copy { margin-top: clamp(32px, 4.2vw, 58px); }
 .booking-copy h3 { font-size: clamp(21px, 2.45vw, 33px); line-height: 1.12; font-weight: 400; letter-spacing: -.025em; text-transform: uppercase; }
 .selected-model { margin-top: 12px; }
