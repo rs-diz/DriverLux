@@ -3,6 +3,7 @@ from pathlib import Path
 import json
 import re
 from urllib.parse import quote
+from source.graphics import grille, icon
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -98,10 +99,8 @@ def page(lang, car=None):
       </div>
     </footer>"""
     model_info = f'<p class="selected-model">{block("model")} · {attrs(car_name(car))}</p>' if car else ""
-    booking_section = f"""<section class="booking" id="booking">
-      <img class="booking-star decorative" src="{prefix}assets/star.webp" alt="" loading="lazy">
-      <div class="booking-copy">
-        <h2>{block('request')}</h2>{model_info}
+    booking_form = f"""<div class="booking-copy" id="booking">
+        <h3>{block('request')}</h3>{model_info}
         <div class="form-inner">
           <form class="booking-form" hidden>
             <label for="customer-name">{block('name')}</label>
@@ -113,6 +112,27 @@ def page(lang, car=None):
           <div class="receipt" hidden aria-live="polite"><p>{block('receipt')}</p><p class="receipt-data"></p></div>
           <p class="form-note">{block('formNote')} <a href="tel:{TEL}">{block('call')}</a></p>
         </div>
+      </div>"""
+    social_label = {"ru": "Мессенджеры и соцсети", "en": "Messengers and social media", "zh": "社交平台"}[lang]
+    social_icons = "".join(
+        f'<li aria-label="{name}" title="{name}">{icon(name)}</li>'
+        for name in ("MAX", "Telegram", "WhatsApp", "VK")
+    )
+    contact_section = f"""<section class="wrap contact" id="contact">
+      <div class="contact-info">
+        <h2>{text(t['nav'][-1], lang)}</h2>
+        <address>
+          <p>{icon('pin')}{block('address')}</p>
+          <p>{icon('phone')}<a href="tel:{TEL}">+7 915 001 02 30</a></p>
+        </address>
+        <ul class="social-icons" aria-label="{social_label}">{social_icons}</ul>
+        {booking_form}
+      </div>
+      <div class="contact-visual">
+        <a class="map-link" href="{MAP}" target="_blank" rel="noopener noreferrer">
+          <img src="{prefix}assets/map.webp" alt="{block('map')}" loading="lazy"><span>{block('map')} ↗</span>
+        </a>
+        {grille()}
       </div>
     </section>"""
 
@@ -142,7 +162,7 @@ def page(lang, car=None):
               </div>
             </div>
           </section>
-          <div class="wrap">{booking_section}</div>
+          {contact_section}
         </main>"""
         seo = f"{car_name(car)} | {t['seo']}"
         description_meta = car["copy"][lang][1]
@@ -160,8 +180,8 @@ def page(lang, car=None):
               </div>
             </article>""")
         benefits = "".join(
-            f'<div><img src="{prefix}assets/{icon}.webp" alt="" loading="lazy"><p>{text(label, lang)}</p></div>'
-            for icon, label in zip(["insured", "guard", "policy", "chauffeur"], t["benefits"])
+            f'<div>{icon(symbol)}<p>{text(label, lang)}</p></div>'
+            for symbol, label in zip(["insured", "guard", "policy", "chauffeur"], t["benefits"])
         )
         stats = "".join(f'<div><strong>{text(value, lang)}</strong><p>{text(label, lang)}</p></div>'
                         for value, label in zip(t["metrics"], t["metricLabels"]))
@@ -193,11 +213,11 @@ def page(lang, car=None):
           <section class="wrap about" id="about">
             <div><h2>{about[0]}</h2><p>{about[1]}</p><p>{about[2]}</p></div>
             <div class="about-secondary"><p>{about[3]}</p><p>{about[4]}</p><p>{about[5]}</p><strong>{about[6]}</strong>
-              <img class="decorative" src="{prefix}assets/star.webp" alt="" loading="lazy"></div>
+              {grille()}</div>
           </section>
           <section class="catalog" id="catalog"><div class="wrap"><h2>{block('catalog')}</h2><div class="car-grid">{"".join(cards)}</div></div></section>
           <section class="wrap benefits" id="benefits"><h2>{block('advantages')}</h2>
-            <div class="benefits-body"><img class="decorative" src="{prefix}assets/star-large.webp" alt="" loading="lazy">
+            <div class="benefits-body">{grille()}
               <div class="benefits-grid">{benefits}</div><div class="metrics">{stats}</div>
             </div>
           </section>
@@ -214,13 +234,7 @@ def page(lang, car=None):
             </details>
           </section>
           <section class="wrap faq" id="faq"><h2>{block('faq')}</h2>{faq}</section>
-          <div class="wrap">
-            <section class="contact" id="contact">
-              <div><h2>{text(t['nav'][-1], lang)}</h2><address><p><span aria-hidden="true">◉</span>{block('address')}</p>
-                <p><span aria-hidden="true">☎</span><a href="tel:{TEL}">+7 915 001 02 30</a></p></address></div>
-              <a class="map-link" href="{MAP}" target="_blank" rel="noopener noreferrer"><img src="{prefix}assets/map.webp" alt="{block('map')}" loading="lazy"><span>{block('map')} ↗</span></a>
-            </section>{booking_section}
-          </div>
+          {contact_section}
         </main>"""
         seo, description_meta = t["seo"], t["hero"][2]
 
