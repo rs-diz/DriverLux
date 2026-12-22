@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "e-class",
+    "name": "Mercedes-Benz E-Class",
+    "series": "W213",
+    "years": "2018+",
+    "rate": 2100,
+    "distance": 70,
+    "source": "https://media.mercedes-benz.com/en/article/80c034f7-82c7-4232-8530-f6176b63405c",
+    "copy": {
+      "ru": [
+        "Сдержанный бизнес-седан для встреч и трансферов",
+        "E-Class поколения W213 появился в 2016 году. Классический кузов седана и ориентированная на комфорт настройка делают эту модель уместной для деловых встреч, поездок по Москве и трансфера в аэропорт."
+      ],
+      "en": [
+        "An understated business saloon for meetings and transfers",
+        "The W213 E-Class debuted in 2016. Its classic saloon profile and emphasis on comfort suit business meetings, trips around Moscow and airport transfers."
+      ],
+      "zh": [
+        "低调得体的商务轿车，适合会面与接送",
+        "W213 代 E 级于 2016 年推出。经典轿车造型与注重舒适性的设计，适合商务会面、莫斯科市内出行和机场接送。"
+      ]
+    }
+  },
+  {
+    "slug": "s-class-w222",
+    "name": "Mercedes-Benz S-Class",
+    "series": "W222",
+    "years": "2018–2020",
+    "rate": 4200,
+    "distance": 70,
+    "source": "https://media.mercedes-benz.com/en/article/89b3dd4d-5700-4fde-8762-4a98bfc303cf",
+    "copy": {
+      "ru": [
+        "Представительский седан для деловых поездок",
+        "Обновлённое поколение W222 Mercedes-Benz представил в 2017 году. Среди оснащения серии производитель указывал пневмоподвеску AIRMATIC с регулируемым демпфированием. Подходит для встречи гостей и поездок между переговорами."
+      ],
+      "en": [
+        "An executive saloon for business travel",
+        "Mercedes-Benz introduced the refreshed W222 in 2017. The manufacturer listed AIRMATIC air suspension with variable damping among the series equipment. A fitting choice for welcoming guests and travelling between meetings."
+      ],
+      "zh": [
+        "适合商务出行的行政级轿车",
+        "梅赛德斯-奔驰于 2017 年推出改款 W222。该系列配备可调阻尼的 AIRMATIC 空气悬架。适合迎接宾客及往返商务会议。"
+      ]
+    }
+  },
+  {
+    "slug": "mercedes-maybach",
+    "name": "Mercedes-Maybach S-Class",
+    "series": "X222",
+    "years": "2017–2020",
+    "rate": 4800,
+    "distance": 85,
+    "source": "https://media.mercedes-benz.com/en/article/3ac7e072-f683-494d-81ac-9e2b88a6fb2f",
+    "copy": {
+      "ru": [
+        "Больше пространства для пассажиров сзади",
+        "У Mercedes-Maybach серии 222 колёсная база на 200 мм длиннее, чем у длиннобазного S-Class. Дополнительное пространство особенно уместно для торжественных выездов, встреч важных гостей и поездок с водителем."
+      ],
+      "en": [
+        "More space for rear passengers",
+        "The 222-series Mercedes-Maybach has a wheelbase 200 mm longer than the long-wheelbase S-Class. The extra space is well suited to special occasions, VIP arrivals and chauffeur-driven journeys."
+      ],
+      "zh": [
+        "为后排乘客留出更多空间",
+        "222 系列梅赛德斯-迈巴赫的轴距比长轴距 S 级再增加 200 毫米。宽敞的后排适合庆典、贵宾接待及专车出行。"
+      ]
+    }
+  },
+  {
+    "slug": "v-class",
+    "name": "Mercedes-Benz V-Class",
+    "series": "W447",
+    "years": "2016–2020",
+    "rate": 3500,
+    "distance": 70,
+    "source": "https://media.mercedes-benz.com/en/article/70842962-a522-496b-9e8d-da9400d5b181",
+    "copy": {
+      "ru": [
+        "Минивэн для поездок вместе",
+        "V-Class сочетает пассажирский салон минивэна с отделкой в стиле легковых Mercedes-Benz. При обновлении 2019 года производитель предложил дополнительные варианты задних кресел. Точное число мест и место для багажа уточняйте при бронировании."
+      ],
+      "en": [
+        "A premium van for travelling together",
+        "The V-Class pairs a people carrier’s cabin with interior styling drawn from Mercedes-Benz passenger cars. Its 2019 update added optional rear seats. Ask about seating and luggage space when booking."
+      ],
+      "zh": [
+        "适合结伴出行的豪华商务车",
+        "V 级兼顾多人乘坐空间与梅赛德斯-奔驰乘用车的内饰风格。2019 年改款提供更多后排座椅选项。预约时可确认座位数量和行李空间。"
+      ]
+    }
+  },
+  {
+    "slug": "s-class-w223",
+    "name": "Mercedes-Benz S-Class",
+    "series": "W223",
+    "years": "2021–2023",
+    "rate": 5000,
+    "distance": 100,
+    "source": "https://media.mercedes-benz.com/en/article/c90b03ec-d0ed-423e-8632-f49e46ca6636",
+    "copy": {
+      "ru": [
+        "Новое поколение S-Class с вниманием к заднему ряду",
+        "В поколении W223 Mercedes-Benz уделил особое внимание задним пассажирам. В зависимости от комплектации доступны расширенные регулировки кресел и управление функциями MBUX сзади. Модель подходит для важных встреч и персональных трансферов."
+      ],
+      "en": [
+        "A new generation of S-Class designed around rear passengers",
+        "The W223 places particular emphasis on rear-seat comfort. Depending on specification, it offers extended seat adjustment and rear access to MBUX functions. A natural choice for important meetings and private transfers."
+      ],
+      "zh": [
+        "注重后排体验的新一代 S 级",
+        "W223 代 S 级尤其重视后排舒适性。视配置而定，车辆可提供更多座椅调节功能及后排 MBUX 操控。适合重要会面和专属接送。"
+      ]
+    }
+  },
+  {
+    "slug": "g-class",
+    "name": "Mercedes-Benz G-Class",
+    "series": "",
+    "years": "2021+",
+    "rate": 3500,
+    "distance": 70,
+    "source": "https://media.mercedes-benz.com/en/article/ba38a0de-093a-4ff8-b894-a5ea4f496ce7",
+    "copy": {
+      "ru": [
+        "Узнаваемый внедорожник для особых маршрутов",
+        "G-Class сохранил рамную конструкцию и постоянный полный привод. Прямые линии кузова делают его узнаваемым на городских улицах и в кадре. Подходит для мероприятий, съёмок и согласованных загородных маршрутов."
+      ],
+      "en": [
+        "A distinctive SUV for special journeys",
+        "The G-Class retains its ladder frame and permanent all-wheel drive. Its upright silhouette stands out on the street and on camera. Suitable for events, shoots and prearranged journeys outside the city."
+      ],
+      "zh": [
+        "辨识度鲜明的豪华越野车",
+        "G 级保留了梯形车架与全时四轮驱动。硬朗方正的车身在街头和镜头前都极具辨识度，适合活动、拍摄及提前约定的市外行程。"
+      ]
+    }
+  }
+]
