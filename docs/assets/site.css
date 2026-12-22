@@ -26,7 +26,7 @@
   --gutter: clamp(20px, 5vw, 100px);
 }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--back); color: var(--white); font: 16px/1.45 var(--body-font); }
+body { margin: 0; background: var(--back); color: var(--white); font: 350 16px/1.45 var(--body-font); }
 a { color: inherit; text-decoration: none; }
 button, input { font: inherit; }
 a, button, summary, input { -webkit-tap-highlight-color: transparent; }
@@ -73,25 +73,9 @@ summary::-webkit-details-marker { display: none; }
 .about h2 { font-size: clamp(25px, 3.3vw, 43px); text-transform: none; font-weight: 500; margin-bottom: clamp(22px, 3.2vw, 42px); line-height: 1.2; }
 .about p { position: relative; z-index: 1; font-size: clamp(14px, 1.16vw, 16px); line-height: 1.3; }
 .about p + p { margin-top: 17px; }
-.about-secondary { position: relative; min-height: 245px; padding-top: 9px; }
+.about-secondary { padding-top: 9px; }
 .about-secondary strong { position: relative; z-index: 1; display: block; margin-top: 50px; font-family: var(--heading-font); font-size: clamp(26px, 3.1vw, 42px); font-weight: 400; line-height: 1.1; }
-.decorative { pointer-events: none; user-select: none; }
 .line-icon { display: block; width: 24px; height: 24px; flex: none; }
-.grille { display: block; width: 100%; height: auto; color: #fdfdfd; }
-.grille-body { opacity: .25; stroke-width: 1.4; }
-.grille-light {
-  stroke-width: 2;
-  stroke-dasharray: .16 .84;
-  stroke-dashoffset: 1.16;
-  opacity: 0;
-  animation: grille-sweep 7s ease-in-out infinite;
-}
-@keyframes grille-sweep {
-  0%, 18% { opacity: 0; stroke-dashoffset: 1.16; }
-  29%, 47% { opacity: .56; }
-  58%, 100% { opacity: 0; stroke-dashoffset: 0; }
-}
-.about-secondary > .grille { width: 100%; margin-top: 22px; opacity: .72; }
 .catalog, .model-panel { color-scheme: light; color: var(--ink); background: var(--white); }
 .catalog { padding: clamp(45px, 4.1vw, 53px) 0 clamp(64px, 7vw, 95px); }
 .catalog h2, .model-panel h2 { color: var(--ink); }
@@ -105,8 +89,7 @@ summary::-webkit-details-marker { display: none; }
 .catalog .button-outline:hover { background: #eee; border-color: currentColor; }
 .benefits { padding-top: clamp(66px, 7.8vw, 100px); }
 .benefits h2 { max-width: 1090px; text-wrap: initial; }
-.benefits-body { position: relative; padding: clamp(48px, 6.8vw, 88px) 0 clamp(50px, 6vw, 80px); isolation: isolate; }
-.benefits-body > .grille { position: absolute; width: min(86%, 880px); inset: 58% auto auto 50%; transform: translate(-50%, -50%); opacity: .36; z-index: -1; }
+.benefits-body { padding: clamp(48px, 6.8vw, 88px) 0 clamp(50px, 6vw, 80px); }
 .benefits-grid, .metrics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; }
 .benefits-grid .line-icon { width: 70px; height: 70px; margin-bottom: 22px; }
 .benefits-grid p, .metrics p { font-size: clamp(15px, 1.58vw, 21px); max-width: 17ch; line-height: 1.25; }
@@ -147,8 +130,6 @@ summary::-webkit-details-marker { display: none; }
 .social-icons { display: flex; gap: 9px; list-style: none; margin: 22px 0 0; padding: 0; }
 .social-icons li { display: grid; place-items: center; width: 39px; height: 39px; border: 1px solid var(--line); }
 .social-icons .line-icon { width: 23px; height: 23px; }
-.contact-visual { display: grid; gap: clamp(22px, 4vw, 52px); }
-.contact-visual > .grille { opacity: .72; }
 .map-link { position: relative; display: block; }
 .map-link img { width: 100%; object-fit: cover; aspect-ratio: 1.42; filter: grayscale(1); }
 .map-link span { position: absolute; bottom: 12px; right: 12px; padding: 8px 12px; background: var(--back); font-size: 13px; }
@@ -195,15 +176,13 @@ summary::-webkit-details-marker { display: none; }
   .hero-actions .button, .hero-actions .button:first-child { min-width: 0; min-height: 48px; }
   .hero-image { aspect-ratio: 1.44; }
   .about { grid-template-columns: 1fr; padding-bottom: 65px; }
-  .about-secondary { min-height: 0; padding-top: 0; }
-  .about-secondary > .grille { max-width: 460px; }
+  .about-secondary { padding-top: 0; }
   .car-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 13px; }
   .car-card h3 { margin-bottom: 11px; }
   .car-actions { padding-top: 14px; }
   .car-actions .button { padding-inline: 6px; }
   .benefits-grid, .metrics, .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 25px 15px; }
   .benefits-grid .line-icon { width: 54px; height: 54px; margin-bottom: 10px; }
-  .benefits-body > .grille { width: 100%; opacity: .3; }
   .rating-grid { margin-block: 24px; grid-template-columns: 1fr; }
   .review-grid blockquote { min-height: 205px; }
   .contact, .model-grid { grid-template-columns: 1fr; }

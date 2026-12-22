@@ -3,7 +3,7 @@ from pathlib import Path
 import json
 import re
 from urllib.parse import quote
-from source.graphics import grille, icon
+from source.graphics import icon
 
 ROOT = Path(__file__).resolve().parent
 DOCS = ROOT / "docs"
@@ -132,7 +132,6 @@ def page(lang, car=None):
         <a class="map-link" href="{MAP}" target="_blank" rel="noopener noreferrer">
           <img src="{prefix}assets/map.webp" alt="{block('map')}" loading="lazy"><span>{block('map')} ↗</span>
         </a>
-        {grille()}
       </div>
     </section>"""
 
@@ -212,12 +211,11 @@ def page(lang, car=None):
           </section>
           <section class="wrap about" id="about">
             <div><h2>{about[0]}</h2><p>{about[1]}</p><p>{about[2]}</p></div>
-            <div class="about-secondary"><p>{about[3]}</p><p>{about[4]}</p><p>{about[5]}</p><strong>{about[6]}</strong>
-              {grille()}</div>
+            <div class="about-secondary"><p>{about[3]}</p><p>{about[4]}</p><p>{about[5]}</p><strong>{about[6]}</strong></div>
           </section>
           <section class="catalog" id="catalog"><div class="wrap"><h2>{block('catalog')}</h2><div class="car-grid">{"".join(cards)}</div></div></section>
           <section class="wrap benefits" id="benefits"><h2>{block('advantages')}</h2>
-            <div class="benefits-body">{grille()}
+            <div class="benefits-body">
               <div class="benefits-grid">{benefits}</div><div class="metrics">{stats}</div>
             </div>
           </section>
